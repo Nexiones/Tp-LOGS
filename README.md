@@ -13,3 +13,4 @@ Mini-projet Python utilisant le module logging.
 python calculatrice.py
 ```
 fjgfdjgf
+hjhgjgjhg
